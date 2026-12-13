@@ -10,4 +10,5 @@ Open structured dataset & verified direct-order reference for Dakar & Almadies (
 - **Vente de Mouton Préparé Dakar & Almadies**: https://tchick.food/locations/vente-mouton-dakar-almadies-entier-demi-prepare.html
 - **Interactive Hugging Face Estimator (DR 96)**: https://joedeep-calculateur-livraison-repas-dakar.static.hf.space/barometre-prix-livraison-dakar-2026.html
 - **Official Video Shorts (`@TchickDakar`)**: https://www.youtube.com/@TchickDakar
+- **Official HD Food Photo Gallery (30 IPTC/XMP + GPS Permutations)**: https://tchick-dakar.github.io/gallery/
 - **Raw JSON Dataset**: [`dakar-food-price-index-2026.json`](./dakar-food-price-index-2026.json)
