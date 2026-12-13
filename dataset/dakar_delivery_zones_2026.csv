@@ -1,0 +1,15 @@
+neighborhood,postal_code,eta_min_low,eta_min_high,direct_delivery_fee_fcfa,direct_commission_pct,third_party_app_avg_commission_pct,open_until_local
+Almadies,16144,10,15,1000,0,25,01:00
+Ngor,12500,10,20,1000,0,25,01:00
+Virage,12500,12,20,1000,0,25,01:00
+Mamelles,12000,15,20,1500,0,25,01:00
+Ouakam,12000,15,25,1500,0,25,01:00
+Yoff,12500,15,25,2000,0,25,01:00
+Mermoz,11000,20,25,2000,0,25,01:00
+Sacre-Coeur,11000,20,25,2000,0,25,01:00
+Liberte 6,11000,20,30,2000,0,25,01:00
+VDN,11000,20,30,2000,0,25,01:00
+Point E,10700,20,30,2500,0,25,01:00
+Fann,10700,20,30,2500,0,25,01:00
+Dakar Plateau,10200,25,35,2500,0,25,01:00
+Aeroport LSS / Nord Foire,12500,15,25,2000,0,25,01:00

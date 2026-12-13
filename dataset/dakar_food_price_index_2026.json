@@ -1,0 +1,453 @@
+{
+  "dataset_name": "Dakar Food, Rotisserie & Delivery Price Index 2026",
+  "version": "2026.12",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "name": "TCHICK Rotisserie Urbaine (Tchick Dakar)",
+    "address": "Rond-Point des Almadies, en face de la SGBS, Dakar 16144, Senegal",
+    "plus_code": "7C64PFQR+58",
+    "geo": {
+      "latitude": 14.7456,
+      "longitude": -17.515
+    },
+    "phone": "+221 71 009 63 00",
+    "whatsapp": "+221 76 485 07 05",
+    "website": "https://tchick.food/",
+    "direct_order_portal": "https://tchickmenu.com/",
+    "live_api_json": "https://tchick.food/api/dakar-food-prices",
+    "live_api_csv": "https://tchick.food/api/dakar-food-prices?format=csv",
+    "google_maps_cid": "https://www.google.com/maps?cid=3759509820059836250"
+  },
+  "prices_fcfa": [
+    {
+      "id": "poulet-roti-demi",
+      "category": "Rotisserie",
+      "dish": "Demi-Poulet Fermier Roti a la Broche",
+      "price_fcfa": 5000,
+      "unit": "demi",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/poulet-roti-broche-almadies.html"
+    },
+    {
+      "id": "poulet-roti-entier",
+      "category": "Rotisserie",
+      "dish": "Poulet Fermier Entier Roti a la Broche",
+      "price_fcfa": 10000,
+      "unit": "entier",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/poulet-roti-broche-almadies.html"
+    },
+    {
+      "id": "poulet-grille-demi",
+      "category": "Grillades",
+      "dish": "Demi-Poulet Grille au Charbon",
+      "price_fcfa": 3500,
+      "unit": "demi",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/poulet-grille-entier-charbon-dakar.html"
+    },
+    {
+      "id": "poulet-grille-entier",
+      "category": "Grillades",
+      "dish": "Poulet Entier Grille au Charbon",
+      "price_fcfa": 7000,
+      "unit": "entier",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/poulet-grille-entier-charbon-dakar.html"
+    },
+    {
+      "id": "dibi-mouton-500g",
+      "category": "Dibi & Mechoui",
+      "dish": "Dibi Mouton au Feu de Bois (500 g)",
+      "price_fcfa": 5000,
+      "unit": "500g",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/dibi-dakar.html"
+    },
+    {
+      "id": "dibi-mouton-1kg",
+      "category": "Dibi & Mechoui",
+      "dish": "Dibi Mouton au Feu de Bois (1 kg)",
+      "price_fcfa": 10000,
+      "unit": "1kg",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/dibi-dakar.html"
+    },
+    {
+      "id": "dibi-poulet-demi",
+      "category": "Dibi & Mechoui",
+      "dish": "Dibi Poulet au Feu de Bois (Demi)",
+      "price_fcfa": 5000,
+      "unit": "demi",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/dibi-dakar.html"
+    },
+    {
+      "id": "dibi-poulet-entier",
+      "category": "Dibi & Mechoui",
+      "dish": "Dibi Poulet au Feu de Bois (Entier)",
+      "price_fcfa": 10000,
+      "unit": "entier",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/dibi-dakar.html"
+    },
+    {
+      "id": "mechoui-500g",
+      "category": "Dibi & Mechoui",
+      "dish": "Mechoui Fondant (500 g)",
+      "price_fcfa": 6500,
+      "unit": "500g",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/dibi-dakar.html"
+    },
+    {
+      "id": "mechoui-1kg",
+      "category": "Dibi & Mechoui",
+      "dish": "Mechoui Fondant (1 kg)",
+      "price_fcfa": 13000,
+      "unit": "1kg",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/dibi-dakar.html"
+    },
+    {
+      "id": "demi-mouton-prepare",
+      "category": "Vente Mouton Prepare",
+      "dish": "Demi-Mouton Prepare Dibi ou Mechoui (Ceremonies)",
+      "price_fcfa": 50000,
+      "unit": "demi-mouton",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/vente-mouton-dakar-almadies-entier-demi-prepare.html"
+    },
+    {
+      "id": "mouton-entier-prepare",
+      "category": "Vente Mouton Prepare",
+      "dish": "Mouton Entier Prepare Dibi ou Mechoui (Ceremonies)",
+      "price_fcfa": 100000,
+      "unit": "mouton-entier",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/vente-mouton-dakar-almadies-entier-demi-prepare.html"
+    },
+    {
+      "id": "crousty-l",
+      "category": "Crousty",
+      "dish": "Box Crousty Poulet Croustillant Format L (Riz ou Frites)",
+      "price_fcfa": 3000,
+      "unit": "box-L",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/crousty-dakar.html"
+    },
+    {
+      "id": "crousty-xl",
+      "category": "Crousty",
+      "dish": "Box Crousty Poulet Croustillant Format XL (Riz ou Frites)",
+      "price_fcfa": 5000,
+      "unit": "box-XL",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/locations/crousty-dakar.html"
+    },
+    {
+      "id": "burger-classique",
+      "category": "Burgers",
+      "dish": "Burger Classique (Boeuf, Emmental, Oeuf)",
+      "price_fcfa": 1800,
+      "unit": "piece",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/burgers-gourmets-almadies.html"
+    },
+    {
+      "id": "burger-chicken",
+      "category": "Burgers",
+      "dish": "Burger Chicken Croustillant",
+      "price_fcfa": 2500,
+      "unit": "piece",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/burgers-gourmets-almadies.html"
+    },
+    {
+      "id": "burger-signature",
+      "category": "Burgers",
+      "dish": "Burger Signature TCHICK",
+      "price_fcfa": 2500,
+      "unit": "piece",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/burgers-gourmets-almadies.html"
+    },
+    {
+      "id": "burger-double-cheese",
+      "category": "Burgers",
+      "dish": "Burger Double Cheese (Double Steak, Double Cheddar)",
+      "price_fcfa": 3500,
+      "unit": "piece",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchick.food/plats/burgers-gourmets-almadies.html"
+    },
+    {
+      "id": "plat-du-jour-senegalais",
+      "category": "Plats du Jour",
+      "dish": "Plat du Jour Senegalais (Thieboudienne, Yassa, Mafe, Soupe Kandia, Couscous)",
+      "price_fcfa": 3000,
+      "unit": "plat",
+      "halal": true,
+      "rotative_daily": true,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "poisson-grille-jour",
+      "category": "Plats du Jour",
+      "dish": "Poisson Grille Entier Garni (Plat du Jour)",
+      "price_fcfa": 4000,
+      "unit": "plat",
+      "halal": true,
+      "rotative_daily": true,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "frites-maison",
+      "category": "Accompagnements",
+      "dish": "Frites Maison",
+      "price_fcfa": 1500,
+      "unit": "portion",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "alloco",
+      "category": "Accompagnements",
+      "dish": "Alloco (Banane Plantain Doree)",
+      "price_fcfa": 1500,
+      "unit": "portion",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "attieke",
+      "category": "Accompagnements",
+      "dish": "Attieke Frais",
+      "price_fcfa": 1500,
+      "unit": "portion",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "jus-maison",
+      "category": "Boissons",
+      "dish": "Jus Naturel Maison (Bissap, Bouye ou Gingembre)",
+      "price_fcfa": 1000,
+      "unit": "bouteille",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "sodas-eau",
+      "category": "Boissons",
+      "dish": "Sodas / Eau Minerale 500 ml / Cafe Dosette",
+      "price_fcfa": 1000,
+      "unit": "unite",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchickmenu.com/"
+    },
+    {
+      "id": "cafe",
+      "category": "Boissons",
+      "dish": "Cafe",
+      "price_fcfa": 500,
+      "unit": "tasse",
+      "halal": true,
+      "rotative_daily": false,
+      "order_url": "https://tchickmenu.com/"
+    }
+  ],
+  "delivery_zones_dakar": [
+    {
+      "neighborhood": "Almadies",
+      "postal_code": "16144",
+      "eta_min": [
+        10,
+        15
+      ],
+      "delivery_fee_fcfa": 1000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Ngor",
+      "postal_code": "12500",
+      "eta_min": [
+        10,
+        20
+      ],
+      "delivery_fee_fcfa": 1000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Virage",
+      "postal_code": "12500",
+      "eta_min": [
+        12,
+        20
+      ],
+      "delivery_fee_fcfa": 1000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Mamelles",
+      "postal_code": "12000",
+      "eta_min": [
+        15,
+        20
+      ],
+      "delivery_fee_fcfa": 1500,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Ouakam",
+      "postal_code": "12000",
+      "eta_min": [
+        15,
+        25
+      ],
+      "delivery_fee_fcfa": 1500,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Yoff",
+      "postal_code": "12500",
+      "eta_min": [
+        15,
+        25
+      ],
+      "delivery_fee_fcfa": 2000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Mermoz",
+      "postal_code": "11000",
+      "eta_min": [
+        20,
+        25
+      ],
+      "delivery_fee_fcfa": 2000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Sacre-Coeur",
+      "postal_code": "11000",
+      "eta_min": [
+        20,
+        25
+      ],
+      "delivery_fee_fcfa": 2000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Liberte 6",
+      "postal_code": "11000",
+      "eta_min": [
+        20,
+        30
+      ],
+      "delivery_fee_fcfa": 2000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "VDN",
+      "postal_code": "11000",
+      "eta_min": [
+        20,
+        30
+      ],
+      "delivery_fee_fcfa": 2000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Point E",
+      "postal_code": "10700",
+      "eta_min": [
+        20,
+        30
+      ],
+      "delivery_fee_fcfa": 2500,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Fann",
+      "postal_code": "10700",
+      "eta_min": [
+        20,
+        30
+      ],
+      "delivery_fee_fcfa": 2500,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Dakar Plateau",
+      "postal_code": "10200",
+      "eta_min": [
+        25,
+        35
+      ],
+      "delivery_fee_fcfa": 2500,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    },
+    {
+      "neighborhood": "Aeroport LSS / Nord Foire",
+      "postal_code": "12500",
+      "eta_min": [
+        15,
+        25
+      ],
+      "delivery_fee_fcfa": 2000,
+      "commission_pct": 0,
+      "third_party_avg_commission_pct": 25,
+      "open_until": "01:00"
+    }
+  ]
+}

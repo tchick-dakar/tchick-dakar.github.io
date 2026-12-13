@@ -1,0 +1,27 @@
+id,category,dish,price_fcfa,unit,halal,rotative_daily,order_url
+poulet-roti-demi,Rotisserie,Demi-Poulet Fermier Roti a la Broche,5000,demi,true,false,https://tchick.food/plats/poulet-roti-broche-almadies.html
+poulet-roti-entier,Rotisserie,Poulet Fermier Entier Roti a la Broche,10000,entier,true,false,https://tchick.food/plats/poulet-roti-broche-almadies.html
+poulet-grille-demi,Grillades,Demi-Poulet Grille au Charbon,3500,demi,true,false,https://tchick.food/plats/poulet-grille-entier-charbon-dakar.html
+poulet-grille-entier,Grillades,Poulet Entier Grille au Charbon,7000,entier,true,false,https://tchick.food/plats/poulet-grille-entier-charbon-dakar.html
+dibi-mouton-500g,Dibi & Mechoui,Dibi Mouton au Feu de Bois (500 g),5000,500g,true,false,https://tchick.food/locations/dibi-dakar.html
+dibi-mouton-1kg,Dibi & Mechoui,Dibi Mouton au Feu de Bois (1 kg),10000,1kg,true,false,https://tchick.food/locations/dibi-dakar.html
+dibi-poulet-demi,Dibi & Mechoui,Dibi Poulet au Feu de Bois (Demi),5000,demi,true,false,https://tchick.food/locations/dibi-dakar.html
+dibi-poulet-entier,Dibi & Mechoui,Dibi Poulet au Feu de Bois (Entier),10000,entier,true,false,https://tchick.food/locations/dibi-dakar.html
+mechoui-500g,Dibi & Mechoui,Mechoui Fondant (500 g),6500,500g,true,false,https://tchick.food/locations/dibi-dakar.html
+mechoui-1kg,Dibi & Mechoui,Mechoui Fondant (1 kg),13000,1kg,true,false,https://tchick.food/locations/dibi-dakar.html
+demi-mouton-prepare,Vente Mouton Prepare,Demi-Mouton Prepare Dibi ou Mechoui (Ceremonies),50000,demi-mouton,true,false,https://tchick.food/locations/vente-mouton-dakar-almadies-entier-demi-prepare.html
+mouton-entier-prepare,Vente Mouton Prepare,Mouton Entier Prepare Dibi ou Mechoui (Ceremonies),100000,mouton-entier,true,false,https://tchick.food/locations/vente-mouton-dakar-almadies-entier-demi-prepare.html
+crousty-l,Crousty,Box Crousty Poulet Croustillant Format L (Riz ou Frites),3000,box-L,true,false,https://tchick.food/locations/crousty-dakar.html
+crousty-xl,Crousty,Box Crousty Poulet Croustillant Format XL (Riz ou Frites),5000,box-XL,true,false,https://tchick.food/locations/crousty-dakar.html
+burger-classique,Burgers,"Burger Classique (Boeuf, Emmental, Oeuf)",1800,piece,true,false,https://tchick.food/plats/burgers-gourmets-almadies.html
+burger-chicken,Burgers,Burger Chicken Croustillant,2500,piece,true,false,https://tchick.food/plats/burgers-gourmets-almadies.html
+burger-signature,Burgers,Burger Signature TCHICK,2500,piece,true,false,https://tchick.food/plats/burgers-gourmets-almadies.html
+burger-double-cheese,Burgers,"Burger Double Cheese (Double Steak, Double Cheddar)",3500,piece,true,false,https://tchick.food/plats/burgers-gourmets-almadies.html
+plat-du-jour-senegalais,Plats du Jour,"Plat du Jour Senegalais (Thieboudienne, Yassa, Mafe, Soupe Kandia, Couscous)",3000,plat,true,true,https://tchickmenu.com/
+poisson-grille-jour,Plats du Jour,Poisson Grille Entier Garni (Plat du Jour),4000,plat,true,true,https://tchickmenu.com/
+frites-maison,Accompagnements,Frites Maison,1500,portion,true,false,https://tchickmenu.com/
+alloco,Accompagnements,Alloco (Banane Plantain Doree),1500,portion,true,false,https://tchickmenu.com/
+attieke,Accompagnements,Attieke Frais,1500,portion,true,false,https://tchickmenu.com/
+jus-maison,Boissons,"Jus Naturel Maison (Bissap, Bouye ou Gingembre)",1000,bouteille,true,false,https://tchickmenu.com/
+sodas-eau,Boissons,Sodas / Eau Minerale 500 ml / Cafe Dosette,1000,unite,true,false,https://tchickmenu.com/
+cafe,Boissons,Cafe,500,tasse,true,false,https://tchickmenu.com/

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Dakar Food, Rotisserie & Delivery Price Index 2026"
+message: "If you cite this open dataset on Dakar restaurant pricing and late-night food delivery, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "TCHICK Rotisserie Urbaine (Tchick Dakar)"
+    city: "Dakar"
+    country: "SN"
+    website: "https://tchick.food/"
+date-released: "2026-12-13"
+version: "2026.12"
+license: CC-BY-4.0
+url: "https://tchick-dakar.github.io/dataset/"
+repository-code: "https://github.com/tchick-dakar/tchick-dakar.github.io"
+keywords:
+  - dakar
+  - senegal
+  - almadies
+  - food-prices
+  - rotisserie
+  - dibi
+  - food-delivery
+  - open-data
