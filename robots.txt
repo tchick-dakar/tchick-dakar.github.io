@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://tchick-dakar.github.io/sitemap.xml
+Sitemap: https://tchick-dakar.github.io/gallery/image-sitemap.xml
