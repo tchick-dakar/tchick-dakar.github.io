@@ -20,30 +20,215 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien coûte la livraison de repas à Dakar chez TCHICK ?", "acceptedAnswer": {"@type": "Answer", "text": "Les tarifs plats sont 100 % directs sans majoration d'application (dès 1 800 FCFA le burger et 3 000 FCFA le plat du jour), avec frais de livraison transparents selon votre quartier (1 000 F fixe aux Almadies / Ngor / Mamelles)."}}, {"@type": "Question", "name": "Peut-on commander à manger à Dakar après 23h00 ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, TCHICK Rôtisserie Urbaine cuisine et livre chaud 7j/7 jusqu'à 01h00 du matin (du lundi au samedi dès 12h00, dimanche dès 16h00)."}}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TCHICK Dakar Hub", "item": "https://tchick-dakar.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Livraison Repas Dakar & Commander à Manger à Dakar (15–30 min · 0 % Co", "item": "https://tchick-dakar.github.io/livraison-repas-dakar.html"}]}</script>
   <style>
-    body{margin:0;background:#09090b;color:#f4f4f5;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
-    .wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
-    .hero{background:#18181b;border:1px solid rgba(251,191,36,.3);border-radius:18px;overflow:hidden;margin-bottom:20px}
-    .hero img{width:100%;height:auto;max-height:360px;object-fit:cover;display:block}
-    .pad{padding:20px}
-    h1{margin:0 0 12px;font-size:clamp(22px,4vw,30px);line-height:1.2;color:#fff}
-    .ctas{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-    .btn-primary{background:#22c55e;color:#052e16;font-weight:900;padding:12px 18px;border-radius:12px;text-decoration:none;display:inline-block}
-    .btn-gold{background:#fbbf24;color:#18181b;font-weight:900;padding:12px 18px;border-radius:12px;text-decoration:none;display:inline-block}
-    .btn-dark{background:#27272a;color:#fff;font-weight:700;padding:12px 16px;border-radius:12px;text-decoration:none;border:1px solid rgba(255,255,255,.15);display:inline-block}
-    .card{background:#18181b;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:18px;margin-bottom:16px}
-    table{width:100%;border-collapse:collapse;font-size:14px}
-    td,th{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left}
-    th{color:#a1a1aa;font-size:12px;text-transform:uppercase}
-    a{color:#fbbf24}
-  </style>
+:root{--bg:#0b0a09;--card:#171412;--line:rgba(255,255,255,.10);--gold:#fbbf24;--green:#22c55e;--orange:#ea580c;--txt:#fafaf9;--muted:#a8a29e}
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{background:var(--bg);color:var(--txt);line-height:1.45;padding-bottom:96px}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(11,10,9,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:16px;color:#fff;text-decoration:none}
+.pill-rating{background:rgba(251,191,36,.15);color:var(--gold);border:1px solid rgba(251,191,36,.35);padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+.top-btn{padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.top-btn.call{background:var(--gold);color:#14110f}
+.top-btn.menu{background:var(--green);color:#052e16}
+.wrap{max-width:980px;margin:0 auto;padding:14px 14px 24px}
+.hero-banner{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(251,191,36,.32);margin-bottom:16px;background:#171412}
+.hero-banner img{width:100%;height:260px;object-fit:cover;display:block;filter:brightness(.76)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(11,10,9,.92) 95%);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.hero-overlay h1{font-size:clamp(20px,3.8vw,28px);font-weight:900;line-height:1.18;color:#fff;margin-bottom:6px;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.hero-sub{font-size:13.5px;color:#e7e5e4;margin-bottom:12px}
+.hero-ctas{display:flex;gap:10px;flex-wrap:wrap}
+.cta-main{background:var(--green);color:#052e16;font-weight:900;padding:11px 18px;border-radius:12px;text-decoration:none;font-size:14px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 6px 20px rgba(34,197,94,.28)}
+.cta-sec{background:rgba(255,255,255,.12);color:#fff;font-weight:800;padding:11px 16px;border-radius:12px;text-decoration:none;font-size:13.5px;border:1px solid rgba(255,255,255,.2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.dish:hover{transform:translateY(-2px);border-color:rgba(251,191,36,.45)}
+.dish-media{position:relative;aspect-ratio:1/1;overflow:hidden;background:#1c1917}
+.dish-media img{width:100%;height:100%;object-fit:cover;display:block}
+.dish-badge{position:absolute;top:8px;left:8px;background:rgba(11,10,9,.86);color:var(--gold);font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;border:1px solid rgba(251,191,36,.35)}
+.dish-body{padding:12px;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:10px}
+.dish-name{font-size:15px;font-weight:900;color:#fff;line-height:1.25}
+.dish-sub{font-size:12px;color:var(--muted);margin-top:3px}
+.dish-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dish-price{font-size:16px;font-weight:900;color:var(--gold);white-space:nowrap}
+.add-btn{background:var(--orange);color:#fff;border:0;border-radius:10px;padding:8px 12px;font-size:12.5px;font-weight:900;cursor:pointer;white-space:nowrap}
+.add-btn:hover{background:#c2410c}
+.cart-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:956px;margin:0 auto;background:#18181b;border:1.5px solid var(--gold);border-radius:16px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;box-shadow:0 12px 32px rgba(0,0,0,.75)}
+.cart-info{font-size:13.5px;font-weight:800;color:#fff}
+.cart-actions{display:flex;gap:8px;flex-wrap:wrap}
+.cart-btn{padding:9px 14px;border-radius:11px;font-size:13px;font-weight:900;text-decoration:none;border:0;cursor:pointer}
+.cart-btn.wa{background:var(--green);color:#052e16}
+.cart-btn.wave{background:var(--gold);color:#14110f}
+details.seo-archive{margin-top:26px;background:rgba(24,24,27,.55);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:10px 14px;color:var(--muted);font-size:13px}
+details.seo-archive summary{cursor:pointer;font-weight:700;color:#78716c;list-style:none;font-size:12.5px}
+details.seo-archive[open] summary{margin-bottom:12px;color:var(--gold)}
+details.seo-archive a{color:var(--gold)}
+details.seo-archive table{width:100%;border-collapse:collapse;margin:10px 0}
+details.seo-archive td,details.seo-archive th{padding:7px 6px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left}
+@media(max-width:540px){.grid{grid-template-columns:1fr 1fr;gap:10px}.dish-body{padding:9px}.dish-name{font-size:13.5px}.dish-price{font-size:14px}.add-btn{padding:7px 9px;font-size:11.5px}.hero-banner img{height:210px}}
+</style>
 </head>
 <body>
+
+<header class="topbar">
+  <a class="brand" href="https://tchickmenu.com/">🔥 TCHICK Dakar <span class="pill-rating">★ 4,5/5</span></a>
+  <div class="top-actions">
+    <a class="top-btn call" href="tel:+221710096300">📞 71 009 63 00</a>
+    <a class="top-btn menu" href="https://tchickmenu.com/">🛒 Menu du Jour &amp; Wave</a>
+  </div>
+</header>
 <main class="wrap">
-  <div style="font-size:13px;color:#a1a1aa;margin-bottom:12px;"><a href="./" style="color:#fbbf24;text-decoration:none;">← TCHICK Dakar Hub</a> · Rond-Point des Almadies (face SGBS), Dakar 16144 · ★ 4,5/5 Google Maps</div>
+  <section class="hero-banner">
+    <img src="./gallery/img/poulet-roti-broche-dakar-almadies-16x9.webp" alt="Plats chauds livrés en 15–30 min à Dakar — TCHICK Almadies" decoding="async" />
+    <div class="hero-overlay">
+      <h1>Livraison Repas Dakar & Commander à Manger — 15–30 min (0 % Commission)</h1>
+      <div class="hero-sub">Commandez vos plats chauds en 1 clic · Wave, Orange Money ou Espèces · Ouvert jusqu’à 01h00</div>
+      <div class="hero-ctas">
+        <a class="cta-main" href="https://tchickmenu.com/">⚡ Commander en 1 clic (Wave / Espèces)</a>
+        <a class="cta-sec" href="https://wa.me/221710096300?text=Bonjour%20TCHICK%20!%20Je%20souhaite%20commander">💬 WhatsApp Express</a>
+      </div>
+    </div>
+  </section>
+  <section aria-label="Nos plats chauds à commander maintenant">
+    <div class="grid">
+      
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/poulet-roti-broche-dakar-almadies-1x1.webp" alt="Poulet Rôti à la Broche (Demi) — TCHICK Dakar Almadies" decoding="async" />
+        <span class="dish-badge">🔥 Best-seller</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Poulet Rôti à la Broche (Demi)</div>
+          <div class="dish-sub">Entier 10 000 F · Fermier rôti</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">5 000 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('poulet_roti' 'Poulet Rôti à la Broche (Demi)' 5000 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/thieboudienne-plat-senegalais-dakar-3000f-1x1.webp" alt="Plat du Jour (Thiéboudienne / Yassa) — TCHICK Dakar Almadies" decoding="async" />
+        <span class="dish-badge">🍛 3 000 F</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Plat du Jour (Thiéboudienne / Yassa)</div>
+          <div class="dish-sub">Maffé  Soupe Kandia  Couscous · Midi & Soir</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">3 000 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('thieb' 'Plat du Jour (Thiéboudienne / Yassa)' 3000 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/box-crousty-poulet-riz-sauces-dakar-1x1.webp" alt="Box Crousty Tchick (L) — TCHICK Dakar Almadies" decoding="async" loading="lazy" />
+        <span class="dish-badge">⚡ Populaire</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Box Crousty Tchick (L)</div>
+          <div class="dish-sub">XL = 5 000 F · Poulet pané  riz/frites</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">3 000 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('crousty' 'Box Crousty Tchick (L)' 3000 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/dibi-mouton-feu-de-bois-almadies-dakar-1x1.webp" alt="Dibi Mouton Feu de Bois (500 g) — TCHICK Dakar Almadies" decoding="async" loading="lazy" />
+        <span class="dish-badge">🔥 Feu de bois</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Dibi Mouton Feu de Bois (500 g)</div>
+          <div class="dish-sub">1 kg = 10 000 F · Oignons & moutarde</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">5 000 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('dibi_mouton' 'Dibi Mouton Feu de Bois (500 g)' 5000 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/burger-maison-gourmet-dakar-1x1.webp" alt="Burger Maison Classique — TCHICK Dakar Almadies" decoding="async" loading="lazy" />
+        <span class="dish-badge">🍔 Dès 1 800 F</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Burger Maison Classique</div>
+          <div class="dish-sub">Poulet 2 500 F · Double Signature 3 500 F</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">1 800 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('burger' 'Burger Maison Classique' 1800 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/poisson-braise-attieke-alloco-dakar-1x1.webp" alt="Poisson Braisé Entier + Attiéké — TCHICK Dakar Almadies" decoding="async" loading="lazy" />
+        <span class="dish-badge">🐟 Frais</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Poisson Braisé Entier + Attiéké</div>
+          <div class="dish-sub">Dorade / Sompate · Alloco ou Riz au choix</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">4 000 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('poisson' 'Poisson Braisé Entier + Attiéké' 4000 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/poulet-braise-charbon-dakar-almadies-1x1.webp" alt="Poulet Grillé au Charbon (Demi) — TCHICK Dakar Almadies" decoding="async" loading="lazy" />
+        <span class="dish-badge">🔥 Charbon</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Poulet Grillé au Charbon (Demi)</div>
+          <div class="dish-sub">Entier 7 000 F · Braisé minute</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">3 500 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('poulet_grille' 'Poulet Grillé au Charbon (Demi)' 3500 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    <article class="dish">
+      <div class="dish-media">
+        <img src="./gallery/img/vente-mouton-mechoui-entier-demi-dakar-1x1.webp" alt="Demi-Mouton Préparé (Rôti) — TCHICK Dakar Almadies" decoding="async" loading="lazy" />
+        <span class="dish-badge">🎉 Événements</span>
+      </div>
+      <div class="dish-body">
+        <div>
+          <div class="dish-name">Demi-Mouton Préparé (Rôti)</div>
+          <div class="dish-sub">Mouton Entier 100 000 F · Méchoui 6 500 F</div>
+        </div>
+        <div class="dish-foot">
+          <span class="dish-price">50 000 F</span>
+          <button type="button" class="add-btn" onclick="tcAdd('mouton' 'Demi-Mouton Préparé (Rôti)' 50000 this)">+ Ajouter</button>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <details class="seo-archive">
+    <summary>ℹ️ Infos pratiques, grille tarifaire complète &amp; FAQ</summary>
+    <div style="margin-top:10px;"><div style="font-size:13px;color:#a1a1aa;margin-bottom:12px;"><a href="./" style="color:#fbbf24;text-decoration:none;">← TCHICK Dakar Hub</a> · Rond-Point des Almadies (face SGBS), Dakar 16144 · ★ 4,5/5 Google Maps</div>
   <article class="hero">
-    <img src="./gallery/img/poulet-roti-broche-dakar-almadies-16x9.webp" alt="Poulet rôti à la broche et plats sénégalais en livraison directe à Dakar — TCHICK Almadies" decoding="async" />
+    
     <div class="pad">
-      <h1>Livraison Repas Dakar & Commander à Manger à Dakar — Direct 0 % Commission (jusqu’à 01h00)</h1>
+      <h2>Livraison Repas Dakar & Commander à Manger à Dakar — Direct 0 % Commission (jusqu’à 01h00)</h2>
       <p style="font-size:15.5px;color:#e4e4e7;margin:0 0 14px;">Pour commander à manger à Dakar sans payer les 25 à 30 % de majoration des applications tierces, <strong>TCHICK Rôtisserie Urbaine</strong> (Rond-Point des Almadies, en face de la SGBS, Dakar 16144 — 4,5★ Google Maps) assure sa propre <strong>livraison de repas à Dakar</strong> en 15 à 30 minutes, 7j/7 jusqu’à <strong>01h00 du matin</strong>, payable par Wave, Orange Money ou espèces.</p>
       <div class="ctas">
         <a class="btn-primary" href="https://tchickmenu.com/">🛒 Commander en 1 clic (Wave / Espèces)</a>
@@ -86,7 +271,47 @@
   <footer style="font-size:12.5px;color:#a1a1aa;margin-top:20px;line-height:1.7;">
     <div>Autres guides Dakar : <a href='./burger-fast-food-dakar.html' style='color:#fbbf24;text-decoration:none;'>Burger Fast Food Dakar</a> · <a href='./restaurant-almadies-dakar-pas-cher.html' style='color:#fbbf24;text-decoration:none;'>Restaurant Almadies Dakar Pas Cher</a> · <a href='./poisson-braise-attieke-dakar.html' style='color:#fbbf24;text-decoration:none;'>Poisson Braise Attieke Dakar</a> · <a href='./dibiterie-almadies-vente-mouton-dakar.html' style='color:#fbbf24;text-decoration:none;'>Dibiterie Almadies Vente Mouton Dakar</a> · <a href='./dakar-food-delivery-near-me.html' style='color:#fbbf24;text-decoration:none;'>Dakar Food Delivery Near Me</a> · <a href="./dataset/">Dataset Prix Dakar 2026</a> · <a href="./gallery/">Photothèque HD</a></div>
     <div style="margin-top:6px;">TCHICK Rôtisserie Urbaine · Rond-Point des Almadies (en face de la SGBS), Dakar 16144 · Ouvert 7j/7 jusqu’à 01h00 · <a href="https://tchick.food/">tchick.food</a></div>
-  </footer>
+  </footer></div>
+  </details>
 </main>
+
+<div class="cart-bar">
+  <div id="tc-cart-info" class="cart-info">🔥 <strong>TCHICK Almadies</strong> · Livraison 15–30 min · 0 % commission</div>
+  <div class="cart-actions">
+    <a class="cart-btn wave" href="https://tchickmenu.com/">💳 Payer Wave / Carte</a>
+    <a id="tc-cart-wa" class="cart-btn wa" href="https://wa.me/221710096300?text=Bonjour%20TCHICK%20!" target="_blank" rel="noopener">💬 Valider WhatsApp</a>
+  </div>
+</div>
+
+
+<script>
+(function(){
+  var cart = {};
+  function fmt(n){ return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' FCFA'; }
+  function renderBar(){
+    var items = Object.values(cart);
+    var qty = items.reduce(function(s,x){return s+x.qty;}, 0);
+    var tot = items.reduce(function(s,x){return s+(x.price*x.qty);}, 0);
+    var info = document.getElementById('tc-cart-info');
+    var wa = document.getElementById('tc-cart-wa');
+    if(!qty){
+      info.innerHTML = '🔥 <strong>TCHICK Almadies</strong> · Livraison 15–30 min · 0 % commission';
+      wa.href = 'https://wa.me/221710096300?text=' + encodeURIComponent('Bonjour TCHICK ! Je souhaite commander.');
+    } else {
+      info.innerHTML = '🛒 <strong>' + qty + ' plat(s)</strong> · Total : <span style="color:#fbbf24">' + fmt(tot) + '</span>';
+      var lines = items.map(function(x){return x.qty + 'x ' + x.name + ' (' + fmt(x.price*x.qty) + ')';}).join(', ');
+      wa.href = 'https://wa.me/221710096300?text=' + encodeURIComponent('Bonjour TCHICK Dakar ! Je commande : ' + lines + ' — Total : ' + fmt(tot) + ' (Wave / Espèces)');
+    }
+  }
+  window.tcAdd = function(id, name, price, btn){
+    if(!cart[id]) cart[id] = {name:name, price:price, qty:0};
+    cart[id].qty++;
+    if(btn){ btn.textContent = '✓ Ajouté (' + cart[id].qty + ')'; btn.style.background = '#16a34a'; }
+    renderBar();
+  };
+  renderBar();
+})();
+</script>
+
 </body>
 </html>
