@@ -120,20 +120,10 @@
       "order_url": "https://tchick.food/locations/dibi-dakar.html"
     },
     {
-      "id": "demi-mouton-prepare",
-      "category": "Vente Mouton Prepare",
-      "dish": "Demi-Mouton Prepare Dibi ou Mechoui (Ceremonies)",
-      "price_fcfa": 50000,
-      "unit": "demi-mouton",
-      "halal": true,
-      "rotative_daily": false,
-      "order_url": "https://tchick.food/locations/vente-mouton-dakar-almadies-entier-demi-prepare.html"
-    },
-    {
       "id": "mouton-entier-prepare",
       "category": "Vente Mouton Prepare",
       "dish": "Mouton Entier Prepare Dibi ou Mechoui (Ceremonies)",
-      "price_fcfa": 100000,
+      "price_fcfa": 130000,
       "unit": "mouton-entier",
       "halal": true,
       "rotative_daily": false,

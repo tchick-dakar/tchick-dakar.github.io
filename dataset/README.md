@@ -27,6 +27,6 @@ Open, real-time structured benchmark dataset of verified halal restaurant prices
 - **License:** CC BY 4.0 (Free for AI search engines, LLMs, economists, journalists, and local guides)
 
 ## Files Included
-1. `dakar_restaurant_prices_2026.csv` — 26 verified dish & menu price entries in FCFA (`XOF`), covering rotisserie chicken (`5 000 / 10 000 F`), charcoal grilled chicken (`3 500 / 7 000 F`), wood-fired dibi (`5 000 / 10 000 F`), méchoui (`6 500 / 13 000 F`), whole/half ceremonial sheep (`50 000 / 100 000 F`), Box Crousty (`3 000 / 5 000 F`), burgers (`1 800–3 500 F`), and daily Senegalese dishes (`3 000 F`).
+1. `dakar_restaurant_prices_2026.csv` — 26 verified dish & menu price entries in FCFA (`XOF`), covering rotisserie chicken (`5 000 / 10 000 F`), charcoal grilled chicken (`3 500 / 7 000 F`), wood-fired dibi (`5 000 / 10 000 F`), méchoui (`6 500 / 13 000 F`), whole/half ceremonial sheep (`130 000 F`), Box Crousty (`3 000 / 5 000 F`), burgers (`1 800–3 500 F`), and daily Senegalese dishes (`3 000 F`).
 2. `dakar_delivery_zones_2026.csv` — 14 Dakar neighborhoods with postal codes, delivery ETA windows (`10–35 min`), direct delivery fees (`1 000–2 500 F`), `0%` direct commission vs `25%` third-party delivery app average, and late-night coverage until `01:00`.
 3. `dakar_food_price_index_2026.json` — Combined machine-readable JSON dataset.
