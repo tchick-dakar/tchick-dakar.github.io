@@ -1,6 +1,6 @@
 {
   "dataset": "Dakar Food Delivery & Almadies Restaurant Price Index 2026",
-  "updated": "2026-12-12",
+  "updated": "2026-12-26",
   "currency": "XOF (FCFA)",
   "geo": {
     "city": "Dakar",
@@ -37,8 +37,7 @@
       "dibi_mouton_ou_poulet_1kg": 10000,
       "mechoui_500g": 6500,
       "mechoui_1kg": 13000,
-      "demi_mouton_prepare_dibi": 50000,
-      "mouton_entier_prepare_dibi": 100000
+      "mouton_entier_prepare_dibi": 130000
     },
     "delivery_fees_fcfa": {
       "almadies_ngor_virage": {
