@@ -19,7 +19,7 @@ pretty_name: Dakar Food, Rotisserie & Delivery Price Index 2026
 
 Open, real-time structured benchmark dataset of verified halal restaurant prices, late-night delivery zones (until **01:00 AM GMT**), and zero-commission direct ordering across **14 neighborhoods in Dakar, Senegal** (*Almadies, Ngor, Virage, Mamelles, Ouakam, Yoff, Mermoz, Sacré-Cœur, Liberté 6, VDN, Point E, Fann, Plateau, Aéroport LSS*).
 
-- **Publisher / Data Maintainer:** [TCHICK Rôtisserie Urbaine (Tchick Dakar)](https://tchick.food/) — Rond-Point des Almadies, en face de la SGBS, Dakar 16144 (`Plus Code: 7C64PFQR+58` · `4.5 ★` Google Maps)
+- **Publisher / Data Maintainer:** [TCHICK Rôtisserie Urbaine (Tchick Dakar)](https://tchick.food/) — Rond-Point des Almadies, en face de la SGBS, Dakar 16144 (`Plus Code: 7C64PFQR+58` · `4.6 ★` Google Maps)
 - **Live Real-Time JSON API:** `https://tchick.food/api/dakar-food-prices`
 - **Live CSV Export:** `https://tchick.food/api/dakar-food-prices?format=csv`
 - **Direct 0% Commission Ordering (Wave / Orange Money / Cash):** `https://tchickmenu.com/`
